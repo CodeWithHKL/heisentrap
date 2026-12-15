@@ -1,0 +1,8 @@
+{
+  global:
+    __tsan_*; pthread_*; syscall; sched_yield; nanosleep; clock_nanosleep;
+    usleep; sleep; clock_gettime; gettimeofday; time;
+  # Without this, the program's own instrumented copies of templates such as
+  # std::vector::push_back would replace ours, and the scheduler would schedule itself.
+  local: *;
+};

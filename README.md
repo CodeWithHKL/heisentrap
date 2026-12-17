@@ -1,5 +1,12 @@
 # heisentrap
 
+![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-3.20+-064F8C?logo=cmake&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-ThreadSanitizer%20pass-A42E2B?logo=gnu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-glibc-FCC624?logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-tests-3776AB?logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&logoColor=white)
+
 Finds concurrency bugs that almost never happen, then makes them happen every time.
 
 It runs a C++ program with **one thread at a time** and chooses which thread goes next. It tries thousands of
